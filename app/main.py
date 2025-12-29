@@ -69,7 +69,7 @@ class FileItem(Base):
 
 Base.metadata.create_all(bind=engine)
 
-# Simple session storage (en mémoire - OK pour demo)
+# Simple session storage (en mémoire)
 sessions = {}
 
 # Cookie settings (M9 corrigé)
@@ -143,4 +143,3 @@ def home(request: Request):
         return {"msg": "Connecté !"}
     return {"msg": "Non connecté - va sur /login"}
 
-# ... garde tes autres endpoints (/download, /share, etc.)
